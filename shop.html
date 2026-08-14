@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Lunara Beauty</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="logo">
+        Lunara Beauty
+    </div>
+
+    <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About</a>
+
+        <a href="shop.html" class="active">Shop</a>
+
+        <a href="perfume.html">Perfume</a>
+
+        <a href="skincare.html">Skincare</a>
+
+        <a href="bodycare.html">Bodycare</a>
+    
+        <a href="haircare.html">Haircare</a>
+
+        <a href="accessories.html">Accessories</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="nav-actions">
+
+        <a href="login.html" class="login-btn">
+            Login
+        </a>
+
+        <a href="cart.html" class="cart-btn">
+            🛒 Cart
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     SHOP HERO
+===================================================== -->
+
+<section class="shop-hero">
+
+    <div class="shop-hero-content">
+
+        <p>
+            DISCOVER YOUR BEAUTY
+        </p>
+
+        <h1>
+            Our <span>Collection</span>
+        </h1>
+
+        <p>
+            Explore our carefully selected beauty
+            products made for your everyday glow.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SHOP PRODUCTS
+===================================================== -->
+
+<section class="shop-section">
+
+    <div class="section-heading">
+
+        <p>
+            LUNARA COLLECTION
+        </p>
+
+        <h2>
+            Beauty Essentials
+        </h2>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    NEW
+                </span>
+
+                <img
+                    src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=85"
+                    alt="Rose Perfume">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    PERFUME
+                </p>
+
+                <h3>
+                    Rose Elegance
+                </h3>
+
+                <p class="product-description">
+                    A soft floral fragrance with
+                    an elegant romantic touch.
+                </p>
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹899
+                    </span>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Rose Elegance', 899)">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    BEST
+                </span>
+
+                <img
+                    src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=85"
+                    alt="Glow Skincare">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    SKINCARE
+                </p>
+
+                <h3>
+                    Glow Face Cream
+                </h3>
+
+                <p class="product-description">
+                    Lightweight daily moisturizer
+                    for soft and glowing skin.
+                </p>
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹599
+                    </span>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Glow Face Cream', 599)">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+ 
+                <img src="https://cdn.shopify.com/s/files/1/0692/0483/6492/files/argan-oil-hair-serum-1944x2048.jpg?v=1739768334"
+     alt="Hair Serum">
+                    
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    HAIRCARE
+                </p>
+
+                <h3>
+                    Nourish Hair Serum
+                </h3>
+
+                <p class="product-description">
+                    A nourishing serum designed
+                    for smooth and healthy-looking hair.
+                </p>
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹699
+                    </span>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Nourish Hair Serum', 699)">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    NEW
+                </span>
+
+                <img
+                    src="https://kld-magazine.sakura.ne.jp/magazine/wp-content/uploads/2023/07/KI-BR1M_SHINE_1-1.jpg"
+     alt="Golden Bracelet">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    ACCESSORIES
+                </p>
+
+                <h3>
+                    Golden Charm Bracelet
+                </h3>
+
+                <p class="product-description">
+                    A delicate accessory that
+                    adds elegance to every look.
+                </p>
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹799
+                    </span>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Golden Charm Bracelet', 799)">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 5 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=85"
+                    alt="Perfume">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    PERFUME
+                </p>
+
+                <h3>
+                    Midnight Bloom
+                </h3>
+
+                <p class="product-description">
+                    A warm and sophisticated fragrance
+                    for evening occasions.
+                </p>
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹999
+                    </span>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Midnight Bloom', 999)">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 6 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    SALE
+                </span>
+
+                <img
+                    src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=85"
+                    alt="Skincare">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    SKINCARE
+                </p>
+
+                <h3>
+                    Hydrating Skin Set
+                </h3>
+
+                <p class="product-description">
+                    A simple skincare set for
+                    hydrated and refreshed skin.
+                </p>
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹749
+                    </span>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Hydrating Skin Set', 749)">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 7 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=800&q=80"
+                    alt="Skincare Products">
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    SKINCARE
+                </p>
+
+                <h3>
+                    Soft Glow Body Lotion
+                </h3>
+
+                <p class="product-description">
+                    A smooth body lotion for
+                    soft and moisturized skin.
+                </p>
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹499
+                    </span>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Soft Glow Body Lotion', 499)">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 8 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="https://prao.com/cdn/shop/files/generated-ac6e8252-e07d-438a-853d-ae08b514072b.jpg?v=1781355095&width=1946"
+     alt="Elegant Hair Clip">
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    ACCESSORIES
+                </p>
+
+                <h3>
+                    Elegant Hair Clip
+                </h3>
+
+                <p class="product-description">
+                    A simple and stylish hair accessory
+                    for your everyday look.
+                </p>
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹299
+                    </span>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Elegant Hair Clip', 299)">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SHOP BANNER
+===================================================== -->
+
+<section class="shop-bottom-banner">
+
+    <div>
+
+        <p>
+            FIND YOUR FAVORITE
+        </p>
+
+        <h2>
+            Your Beauty,
+            Your Choice.
+        </h2>
+
+        <a href="contact.html">
+            Need Help?
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+
+            <h3>
+                Lunara Beauty
+            </h3>
+
+            <p>
+                Beauty products designed to bring
+                elegance, confidence and happiness
+                into your everyday life.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="shop.html">Shop</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Categories
+            </h3>
+
+            <a href="perfume.html">Perfume</a>
+
+            <a href="skincare.html">Skincare</a>
+
+            <a href="bodycare.html">Bodycare</a>
+
+            <a href="haircare.html">Haircare</a>
+
+            <a href="accessories.html">Accessories</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Follow Us
+            </h3>
+
+            <a href="#">Instagram</a>
+
+            <a href="#">Facebook</a>
+
+            <a href="#">Pinterest</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 Lunara Beauty.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+     <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    let cart = JSON.parse(localStorage.getItem("lunaraCart")) || [];
+
+    function saveCart() {
+        localStorage.setItem("lunaraCart", JSON.stringify(cart));
+    }
+
+    function updateCartCount() {
+
+        const count = document.getElementById("navCartCount");
+
+        if (!count) return;
+
+        let total = 0;
+
+        cart.forEach(function (item) {
+            total += item.quantity;
+        });
+
+        count.textContent = total > 0 ? "(" + total + ")" : "";
+    }
+
+    function popup(name) {
+
+        let old = document.getElementById("lunaraPopup");
+
+        if (old) {
+            old.remove();
+        }
+
+        const box = document.createElement("div");
+
+        box.id = "lunaraPopup";
+
+        box.innerHTML = "✓ " + name + " added to cart!";
+
+        box.style.cssText = `
+            position:fixed;
+            top:90px;
+            right:25px;
+            background:#806067;
+            color:white;
+            padding:15px 22px;
+            border-radius:10px;
+            z-index:99999;
+            font-family:Arial,sans-serif;
+            font-size:14px;
+            box-shadow:0 8px 25px rgba(0,0,0,.2);
+        `;
+
+        document.body.appendChild(box);
+
+        setTimeout(function () {
+            box.remove();
+        }, 2200);
+    }
+
+
+    /* ADD TO CART */
+
+    document.addEventListener("click", function (e) {
+
+        const button =
+            e.target.closest(".product-btn, .add-cart");
+
+        if (!button) return;
+
+        e.preventDefault();
+
+        const card =
+            button.closest(".product-card");
+
+        if (!card) {
+            alert("Product card not found!");
+            return;
+        }
+
+        const nameElement =
+            card.querySelector("h3");
+
+        const priceElement =
+            card.querySelector(".price") ||
+            card.querySelector("strong");
+
+        const imageElement =
+            card.querySelector("img");
+
+        const name =
+            nameElement
+                ? nameElement.textContent.trim()
+                : "Product";
+
+        let price = 0;
+
+        if (priceElement) {
+
+            price = parseFloat(
+                priceElement.textContent
+                    .replace(/[₹,]/g, "")
+                    .replace("From", "")
+                    .trim()
+            ) || 0;
+        }
+
+        const image =
+            imageElement
+                ? imageElement.src
+                : "";
+
+
+        const existing =
+            cart.find(function (item) {
+                return item.name === name;
+            });
+
+
+        if (existing) {
+
+            existing.quantity++;
+
+        } else {
+
+            cart.push({
+                name: name,
+                price: price,
+                image: image,
+                quantity: 1
+            });
+        }
+
+
+        saveCart();
+
+        updateCartCount();
+
+        popup(name);
+
+
+        button.textContent = "✓ Added";
+
+        setTimeout(function () {
+            button.textContent = "Add to Cart";
+        }, 1200);
+
+    });
+
+
+    updateCartCount();
+
+});
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Lunara Beauty</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <style>
+        /* ==============================
+           FORGOT PASSWORD POPUP
+        ============================== */
+
+        #forgotPasswordModal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: 99999;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #forgotPasswordModal.show {
+            display: flex;
+        }
+
+        .forgot-box {
+            width: 400px;
+            max-width: 90%;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        .forgot-box h2 {
+            font-family: "Playfair Display", serif;
+            font-size: 32px;
+            margin: 10px 0;
+        }
+
+        .forgot-box p {
+            color: #777;
+            line-height: 1.6;
+        }
+
+        .forgot-small {
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        #forgotEmail {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 14px;
+            margin: 18px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        #resetPasswordBtn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 25px;
+            background: #5b4550;
+            color: white;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        #resetPasswordBtn:hover {
+            opacity: 0.9;
+        }
+
+        #closeForgotModal {
+            position: absolute;
+            right: 15px;
+            top: 10px;
+            border: none;
+            background: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ==============================
+           TOAST
+        ============================== */
+
+        #lunaraToast {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            background: #5b4550;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            z-index: 100000;
+            display: none;
+            font-family: Poppins, sans-serif;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        #lunaraToast.show {
+            display: block;
+        }
+    </style>
+
+</head>
+
+
+<body class="login-page">
+
+
+<!-- ==============================
+     NAVBAR
+============================== -->
+
+<header class="login-navbar">
+
+    <a href="index.html"
+       class="login-logo">
+        Lunara Beauty
+    </a>
+
+    <a href="index.html"
+       class="back-home">
+        ← Back to Home
+    </a>
+
+</header>
+
+
+
+<!-- ==============================
+     LOGIN SECTION
+============================== -->
+
+<section class="login-section">
+
+
+    <!-- LEFT IMAGE -->
+
+    <div class="login-image">
+
+        <div class="login-image-content">
+
+            <p>
+                WELCOME TO LUNARA
+            </p>
+
+            <h1>
+                Beauty Begins
+                <span>With You.</span>
+            </h1>
+
+            <p>
+                Discover beauty products made
+                to celebrate your unique style.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- RIGHT LOGIN -->
+
+    <div class="login-container">
+
+        <div class="login-box">
+
+            <p class="login-small-title">
+                WELCOME BACK
+            </p>
+
+            <h2>
+                Sign In
+            </h2>
+
+            <p class="login-description">
+                Login to continue shopping with
+                Lunara Beauty.
+            </p>
+
+
+            <form id="loginForm">
+
+
+                <!-- EMAIL -->
+
+                <div class="login-form-group">
+
+                    <label for="loginEmail">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+
+                <!-- PASSWORD -->
+
+                <div class="login-form-group">
+
+                    <label for="loginPassword">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        required>
+
+                </div>
+
+
+
+                <!-- OPTIONS -->
+
+                <div class="login-options">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            id="rememberMe">
+
+                        Remember me
+
+                    </label>
+
+
+                    <!-- IMPORTANT -->
+
+                    <a href="#"
+                       id="forgotPasswordLink">
+
+                        Forgot Password?
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- LOGIN -->
+
+                <button
+                    type="submit"
+                    class="login-submit">
+
+                    Login
+
+                </button>
+
+            </form>
+
+
+
+            <!-- SIGNUP -->
+
+            <div class="signup-link">
+
+                <p>
+                    Don't have an account?
+                </p>
+
+                <a href="signup.html">
+                    Create an Account
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==============================
+     FORGOT PASSWORD POPUP
+============================== -->
+
+<div id="forgotPasswordModal">
+
+    <div class="forgot-box">
+
+        <button
+            type="button"
+            id="closeForgotModal">
+            ×
+        </button>
+
+        <p class="forgot-small">
+            RESET YOUR PASSWORD
+        </p>
+
+        <h2>
+            Forgot Password?
+        </h2>
+
+        <p>
+            Enter your email address and
+            we'll help you reset your password.
+        </p>
+
+        <input
+            type="email"
+            id="forgotEmail"
+            placeholder="Enter your email address">
+
+        <button
+            type="button"
+            id="resetPasswordBtn">
+
+            Reset Password
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==============================
+     TOAST
+============================== -->
+
+<div id="lunaraToast"></div>
+
+
+
+<!-- ==============================
+     FORGOT PASSWORD JAVASCRIPT
+============================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const forgotLink =
+        document.getElementById("forgotPasswordLink");
+
+    const modal =
+        document.getElementById("forgotPasswordModal");
+
+    const closeBtn =
+        document.getElementById("closeForgotModal");
+
+    const resetBtn =
+        document.getElementById("resetPasswordBtn");
+
+    const emailInput =
+        document.getElementById("forgotEmail");
+
+    const toast =
+        document.getElementById("lunaraToast");
+
+
+    /* OPEN POPUP */
+
+    forgotLink.addEventListener("click", function (event) {
+
+        event.preventDefault();
+
+        modal.classList.add("show");
+
+        emailInput.focus();
+
+    });
+
+
+    /* CLOSE POPUP */
+
+    closeBtn.addEventListener("click", function () {
+
+        modal.classList.remove("show");
+
+    });
+
+
+    /* CLOSE WHEN CLICKING OUTSIDE */
+
+    modal.addEventListener("click", function (event) {
+
+        if (event.target === modal) {
+
+            modal.classList.remove("show");
+
+        }
+
+    });
+
+
+    /* RESET PASSWORD */
+
+    resetBtn.addEventListener("click", function () {
+
+        const email =
+            emailInput.value.trim();
+
+
+        if (email === "") {
+
+            showLoginToast(
+                "Please enter your email address."
+            );
+
+            return;
+
+        }
+
+
+        if (!email.includes("@")) {
+
+            showLoginToast(
+                "Please enter a valid email address."
+            );
+
+            return;
+
+        }
+
+
+        showLoginToast(
+            "✓ Password reset link sent successfully!"
+        );
+
+
+        emailInput.value = "";
+
+
+        setTimeout(function () {
+
+            modal.classList.remove("show");
+
+        }, 1800);
+
+    });
+
+
+    /* TOAST FUNCTION */
+
+    function showLoginToast(message) {
+
+        toast.textContent = message;
+
+        toast.classList.add("show");
+
+
+        setTimeout(function () {
+
+            toast.classList.remove("show");
+
+        }, 2500);
+
+    }
+
+
+    /* LOGIN */
+
+    const loginForm =
+        document.getElementById("loginForm");
+
+
+    loginForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        showLoginToast(
+            "✓ Login successful! Welcome to Lunara Beauty."
+        );
+
+    });
+
+});
+
+</script>
+
+
+</body>
+</html>

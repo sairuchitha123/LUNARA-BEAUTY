@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Bodycare | Lunara Beauty</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="logo">
+        Lunara Beauty
+    </div>
+
+
+    <nav class="nav-links">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="shop.html">
+            Shop
+        </a>
+
+        <a href="perfume.html">
+            Perfume
+        </a>
+
+        <a href="skincare.html">
+            Skincare
+        </a>
+
+        <a href="bodycare.html" class="active">
+            Bodycare
+        </a>
+
+        <a href="haircare.html">
+            Haircare
+        </a>
+
+        <a href="accessories.html">
+            Accessories
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </nav>
+
+
+    <div class="nav-actions">
+
+        <a href="login.html" class="login-btn">
+            Login
+        </a>
+
+        <a href="cart.html" class="cart-btn">
+            🛒 Cart
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     BODYCARE HERO
+===================================================== -->
+
+
+
+
+
+<!-- =====================================================
+     BODYCARE COLLECTION
+===================================================== -->
+
+<div 
+class="bodycare-heading">
+    <p>LUNARA BEAUTY</p>
+    <h2>Glow From Every Head</h2>
+    
+</div>
+
+    <div class="product-grid">
+
+
+
+       <!-- PRODUCT 1 -->
+
+      <div class="product-card">
+
+        <img
+            src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=800&q=80"
+            alt="Hydrating Body Lotion"
+        >
+
+        <div class="product-info">
+
+            <h3>Hydrating Body Lotion</h3>
+
+            <p>
+             Deeply moisturizing daily body lotion.
+           </p>
+
+           <strong>₹599</strong>
+ 
+           <button
+               class="product-btn"
+               type="button"
+            >
+            Add to Cart
+          </button>
+
+        </div>
+
+      </div>
+
+
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80"
+                alt="Organic Body Scrub"
+                onerror="this.src='https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=80';"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Organic Body Scrub
+                </h3>
+
+                <p>
+                    Gentle exfoliation for smooth-looking skin.
+                </p>
+
+                <strong>
+                    ₹549
+                </strong>
+
+                <button
+                    class="product-btn"
+                    onclick="addToCart(
+                        'Organic Body Scrub',
+                        549,
+                        'https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80'
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80"
+                alt="Shea Body Butter"
+                onerror="this.src='https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=700&q=80';"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Shea Body Butter
+                </h3>
+
+                <p>
+                    Rich creamy care for dry, feeling skin.
+                </p>
+
+                <strong>
+                    ₹699
+                </strong>
+
+                <button
+                    class="product-btn"
+                    onclick="addToCart(
+                        'Shea Body Butter',
+                        699,
+                        'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80'
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80"
+                alt="Body Wash"
+                onerror="this.src='https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=80';"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Gentle Body Wash
+                </h3>
+
+                <p>
+                    A refreshing everyday cleansing essential.
+                </p>
+
+                <strong>
+                    ₹499
+                </strong>
+
+                <button
+                    class="product-btn"
+                    onclick="addToCart(
+                        'Gentle Body Wash',
+                        499,
+                        'https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=700&q=80'
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 5 -->
+
+        <div class="product-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=700&q=80"
+                alt="Body Glow Oil"
+                onerror="this.src='https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=80';"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Body Glow Oil
+                </h3>
+
+                <p>
+                    Lightweight oil for naturally glowing skin.
+                </p>
+
+                <strong>
+                    ₹749
+                </strong>
+
+                <button
+                    class="product-btn"
+                    onclick="addToCart(
+                        'Body Glow Oil',
+                        749,
+                        'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=700&q=80'
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 6 -->
+
+        <div class="product-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80"
+                alt="Body Care Essentials"
+                onerror="this.src='https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80';"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Body Care Essentials
+                </h3>
+
+                <p>
+                    Everyday essentials for complete body care.
+                </p>
+
+                <strong>
+                    ₹799
+                </strong>
+
+                <button
+                    class="product-btn"
+                    onclick="addToCart(
+                        'Body Care Essentials',
+                        799,
+                        'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80'
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 7 -->
+
+        <div class="product-card">
+
+            <img
+    src="https://images.unsplash.com/photo-1601049676869-702ea24cfd58?auto=format&fit=crop&w=800&q=80"
+    alt="Body Cream"
+                onerror="this.src='https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80';"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Nourishing Body Moisturizer
+                </h3>
+
+                <p>
+                    Soft and nourishing moisturizer for daily use.
+                </p>
+
+                <strong>
+                    ₹649
+                </strong>
+
+                <button
+                    class="product-btn"
+                    onclick="addToCart(
+                        'Nourishing Body Moisturizer',
+                        649,
+                        'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=80'
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT 8 -->
+
+        <div class="product-card">
+
+            <img
+             src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=80"
+                alt="Body Moisturizer"
+                onerror="this.src='https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=700&q=80';"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Luxury Body Care Set
+                </h3>
+
+                <p>
+                    A beautiful collection for your self-care routine.
+                </p>
+
+                <strong>
+                    ₹899
+                </strong>
+
+                <button
+                    class="product-btn"
+                    onclick="addToCart(
+                   'Luxury Body Care Set',
+                    899,
+                   'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80'
+                    )">
+                   Add to Cart
+                </button>
+                
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="footer-container">
+
+
+        <div class="footer-column">
+
+            <h3>
+                Lunara Beauty
+            </h3>
+
+            <p>
+                Beauty products designed to bring
+                elegance, confidence and happiness
+                into your everyday life.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="shop.html">
+                Shop
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Categories
+            </h3>
+
+            <a href="perfume.html">
+                Perfume
+            </a>
+
+            <a href="skincare.html">
+                Skincare
+            </a>
+
+            <a href="haircare.html">
+                Haircare
+            </a>
+
+            <a href="bodycare.html">
+                Bodycare
+            </a>
+
+            <a href="accessories.html">
+                Accessories
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Follow Us
+            </h3>
+
+            <a href="#">
+                Instagram
+            </a>
+
+            <a href="#">
+                Facebook
+            </a>
+
+            <a href="#">
+                Pinterest
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 Lunara Beauty.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    let cart = JSON.parse(localStorage.getItem("lunaraCart")) || [];
+
+    function saveCart() {
+        localStorage.setItem("lunaraCart", JSON.stringify(cart));
+    }
+
+    function updateCartCount() {
+
+        const count = document.getElementById("navCartCount");
+
+        if (!count) return;
+
+        let total = 0;
+
+        cart.forEach(function (item) {
+            total += item.quantity;
+        });
+
+        count.textContent = total > 0 ? "(" + total + ")" : "";
+    }
+
+   function popup(name) {
+
+        let old = document.getElementById("lunaraPopup");
+
+        if (old) {
+            old.remove();
+        }
+
+        const box = document.createElement("div");
+
+        box.id = "lunaraPopup";
+
+        box.innerHTML = "✓ " + name + " added to cart!";
+
+        box.style.cssText = `
+            position:fixed;
+            top:90px;
+            right:25px;
+            background:#806067;
+            color:white;
+            padding:15px 22px;
+            border-radius:10px;
+            z-index:99999;
+            font-family:Arial,sans-serif;
+            font-size:14px;
+            box-shadow:0 8px 25px rgba(0,0,0,.2);
+        `;
+
+        document.body.appendChild(box);
+
+        setTimeout(function () {
+            box.remove();
+        }, 2200);
+    }
+    
+    /* ADD TO CART */
+
+    document.addEventListener("click", function (e) {
+
+        const button =
+            e.target.closest(".product-btn, .add-cart");
+
+        if (!button) return;
+
+        e.preventDefault();
+
+        const card =
+            button.closest(".product-card");
+
+        if (!card) {
+            alert("Product card not found!");
+            return;
+        }
+
+        const nameElement =
+            card.querySelector("h3");
+
+        const priceElement =
+            card.querySelector(".price") ||
+            card.querySelector("strong");
+
+        const imageElement =
+            card.querySelector("img");
+
+        const name =
+            nameElement
+                ? nameElement.textContent.trim()
+                : "Product";
+
+        let price = 0;
+
+        if (priceElement) {
+            price = parseFloat(
+                priceElement.textContent
+                    .replace(/[₹,]/g, "")
+                    .replace("From", "")
+                    .trim()
+            ) || 0;
+        }
+
+        const image =
+            imageElement
+                ? imageElement.src
+                : "";
+
+
+        const existing =
+            cart.find(function (item) {
+                return item.name === name;
+            });
+
+
+        if (existing) {
+
+            existing.quantity++;
+
+        } else {
+
+            cart.push({
+                name: name,
+                price: price,
+                image: image,
+                quantity: 1
+            });
+        }
+
+
+        saveCart();
+        updateCartCount();
+
+        popup(name);
+
+
+        button.textContent = "✓ Added";
+
+        setTimeout(function () {
+            button.textContent = "Add to Cart";
+        }, 1200);
+
+    });
+
+
+    updateCartCount();
+
+});
+
+</script>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
